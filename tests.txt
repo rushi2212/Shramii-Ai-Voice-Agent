@@ -1,0 +1,17 @@
+test_01_invalid (test_demo.RepairTests.test_01_invalid) ... ok
+test_02_no_answer (test_demo.RepairTests.test_02_no_answer) ... ok
+test_03_reversal (test_demo.RepairTests.test_03_reversal) ... ok
+test_04_vague (test_demo.RepairTests.test_04_vague) ... ok
+test_05_full (test_demo.RepairTests.test_05_full) ... ok
+test_06_hazard (test_demo.RepairTests.test_06_hazard) ... ok
+test_07_price (test_demo.RepairTests.test_07_price) ... ok
+test_08_stop (test_demo.RepairTests.test_08_stop) ... ok
+test_faq (test_demo.RepairTests.test_faq) ... ok
+test_reschedule (test_demo.RepairTests.test_reschedule) ... ok
+test_schedule (test_demo.RepairTests.test_schedule) ... ok
+test_training (test_demo.RepairTests.test_training) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.320s
+
+OK

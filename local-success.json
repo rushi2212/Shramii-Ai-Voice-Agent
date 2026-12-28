@@ -1,0 +1,117 @@
+{
+  "input": "Washer leaks, City Gate, 9 am",
+  "result": {
+    "customer": 9,
+    "key": "1",
+    "text": "Washer leaks, City Gate, 9 am",
+    "transcript": [
+      "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "1",
+      "Thanks for confirming.",
+      "What is the appliance problem, nearby landmark and preferred time (9 am, 11 am, 1 pm or 3 pm)? / समस्या, नज़दीकी पहचान और समय बताएं।",
+      "Washer leaks, City Gate, 9 am"
+    ],
+    "details": {
+      "problem": "Washer leaks",
+      "landmark": "City Gate",
+      "slot": "09",
+      "urgent": false,
+      "unavailable": false,
+      "opt_out": false,
+      "unclear": false
+    },
+    "action": "book",
+    "reason": "Confirmed for 09:00 with complete details.",
+    "human": false,
+    "suppress": false,
+    "available": [
+      "09"
+    ],
+    "original": "09"
+  },
+  "trace": {
+    "name": "Mock repair success",
+    "id": "01a2bcf8-0a60-7123-b220-01c3a3632652",
+    "start": "2026-12-28T14:05:01.920464+00:00",
+    "end": "2026-12-28T14:05:01.947157+00:00",
+    "error": null,
+    "children": [
+      {
+        "name": "calling",
+        "id": "01a2bcf8-0a65-7503-ba44-dbef7acb62f2",
+        "start": "2026-12-28T14:05:01.925750+00:00",
+        "end": "2026-12-28T14:05:01.927519+00:00",
+        "error": null,
+        "children": [
+          {
+            "name": "RunnableCallable",
+            "id": "01a2bcf8-0a66-7250-990c-2304a10a2368",
+            "start": "2026-12-28T14:05:01.926820+00:00",
+            "end": "2026-12-28T14:05:01.927301+00:00",
+            "error": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "detail",
+        "id": "01a2bcf8-0a6a-7ce3-9848-8b348a50e602",
+        "start": "2026-12-28T14:05:01.930541+00:00",
+        "end": "2026-12-28T14:05:01.943772+00:00",
+        "error": null,
+        "children": [
+          {
+            "name": "RunnableSequence",
+            "id": "01a2bcf8-0a6c-7d22-afce-4578cf6714bd",
+            "start": "2026-12-28T14:05:01.932920+00:00",
+            "end": "2026-12-28T14:05:01.943534+00:00",
+            "error": null,
+            "children": [
+              {
+                "name": "ChatPromptTemplate",
+                "id": "01a2bcf8-0a6e-7012-ab94-7bc28e53852d",
+                "start": "2026-12-28T14:05:01.934772+00:00",
+                "end": "2026-12-28T14:05:01.936027+00:00",
+                "error": null,
+                "children": []
+              },
+              {
+                "name": "RunnableLambda",
+                "id": "01a2bcf8-0a70-73a3-af65-61453101ce12",
+                "start": "2026-12-28T14:05:01.936436+00:00",
+                "end": "2026-12-28T14:05:01.941287+00:00",
+                "error": null,
+                "children": []
+              },
+              {
+                "name": "PydanticOutputParser",
+                "id": "01a2bcf8-0a75-7322-a27d-b67ad2b70a40",
+                "start": "2026-12-28T14:05:01.941827+00:00",
+                "end": "2026-12-28T14:05:01.943402+00:00",
+                "error": null,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "decision",
+        "id": "01a2bcf8-0a78-73b0-bd71-d141609107e4",
+        "start": "2026-12-28T14:05:01.944984+00:00",
+        "end": "2026-12-28T14:05:01.946448+00:00",
+        "error": null,
+        "children": [
+          {
+            "name": "RunnableCallable",
+            "id": "01a2bcf8-0a79-7690-a858-3d52cfa5be94",
+            "start": "2026-12-28T14:05:01.945939+00:00",
+            "end": "2026-12-28T14:05:01.946372+00:00",
+            "error": null,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

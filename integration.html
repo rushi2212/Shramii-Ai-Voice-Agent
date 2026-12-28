@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Shramii • Booking integration</title>
+<style>
+@page{size:A4;margin:14mm}body{max-width:740px;margin:30px auto;font:15px/1.45 'Segoe UI',sans-serif;color:#142d43}header{border-top:6px solid #087966;padding:18px 0 0;color:#087966;font-weight:bold;letter-spacing:2px}h1{font-size:34px;margin:10px 0 18px}h2{font-size:19px;margin:16px 0 5px}section{display:flex;align-items:center;gap:8px}b{background:#12364b;color:white;padding:14px;flex:1;border-radius:6px}small{display:block;color:#adede3}p{margin:4px 0 10px}article{border-top:1px solid #baccd3;padding-top:6px}code{color:#006757;font-weight:bold}footer{padding:14px;background:#e4f5ee;margin-top:20px}@media print{body{margin:0;font-size:13px}}</style>
+<header>SHRAMII &nbsp; / &nbsp; PLATFORM DESIGN &nbsp; 01</header><h1>From booking to dispatch</h1>
+<section><b>Booking API<small>Visits + consent</small></b>→<b>Call worker<small>IVR + text</small></b>→<b>Agent graph<small>Evidence + rules</small></b>→<b>Dispatch API<small>Roster + holds</small></b></section>
+<h2>01 &nbsp; Read tomorrow’s bookings</h2>
+<p>At 17:00 IST, fetch <code>GET /visits?date=YYYY-MM-DD</code>, <code>/technicians</code> and <code>/waitlist</code>. Read visit ID, version, customer reference, consent, slot and technician. Check suppression again just before dialing. Send <code>POST /calls</code> with a unique visit and attempt ID.</p>
+<article><h2>02 &nbsp; Receive signed events</h2>
+<p><code>POST /hooks/calls</code> accepts event ID, attempt, sequence, key, status or transcript. Verify the provider signature and timestamp, deduplicate on event ID, persist and acknowledge. Process in order. A late answer to a superseded attempt goes to review. Stop requests update suppression before any retry.</p></article>
+<article><h2>03 &nbsp; Commit before notifying</h2>
+<p>PostgreSQL owns customers, visits, technicians, waiting_list, call_responses and schedule. Lock affected slots, check booking version and enforce unique day, technician and start time. Commit the decision with an outbox event. A worker upserts MongoDB calls by attempt ID with transcript, extracted fields, FAQ source and reason.</p>
+<p>Use <code>PATCH /visits/{id}</code> with If-Match and an idempotency key. On conflict, reload availability and replan. Emit <code>schedule.ready</code> after sync. Only accepted bookings and consented replacements reach the technician app.</p></article>
+<article><h2>04 &nbsp; Recover and escalate</h2>
+<p>On timeout or 5xx, retry with backoff and jitter up to three times, then alert operations through a dead-letter queue. Replay outbox events after MongoDB outages. Keep missing answers and malformed extractions on hold. Route hazards immediately to the priority desk via <code>POST /cases</code>. Staff resolve holds via <code>case.resolved</code> with an audited version check.</p></article>
+<footer>Production proposal only &nbsp; • &nbsp; Limit transcript access to case staff, redact logs, expire audio and use synthetic data for traces.</footer></html>

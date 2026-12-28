@@ -1,0 +1,10 @@
+{"input":"Washer leaks, City Gate, 9 am","output":{"problem":"Washer leaks","landmark":"City Gate","slot":"09","urgent":false,"unavailable":false,"opt_out":false,"unclear":false}}
+{"input":"फ्रिज ठंडा नहीं करता, मंदिर के पास, सुबह 9 बजे","output":{"problem":"फ्रिज ठंडा नहीं करता","landmark":"मंदिर के पास","slot":"09","urgent":false,"unavailable":false,"opt_out":false,"unclear":false}}
+{"input":"AC noisy, School, 11 am","output":{"problem":"AC noisy","landmark":"School","slot":"11","urgent":false,"unavailable":false,"opt_out":false,"unclear":false}}
+{"input":"पंखा बंद है, बैंक के पास, दोपहर तीन बजे","output":{"problem":"पंखा बंद है","landmark":"बैंक के पास","slot":"15","urgent":false,"unavailable":false,"opt_out":false,"unclear":false}}
+{"input":"Oven broken, Park, 1 pm","output":{"problem":"Oven broken","landmark":"Park","slot":"13","urgent":false,"unavailable":false,"opt_out":false,"unclear":false}}
+{"input":"Burning smell, Gate B, 3 pm","output":{"problem":"Burning smell","landmark":"Gate B","slot":"15","urgent":true,"unavailable":false,"opt_out":false,"unclear":false}}
+{"input":"घर पर नहीं हूँ","output":{"problem":null,"landmark":null,"slot":null,"urgent":false,"unavailable":true,"opt_out":false,"unclear":false}}
+{"input":"Do not call me again","output":{"problem":null,"landmark":null,"slot":null,"urgent":false,"unavailable":false,"opt_out":true,"unclear":false}}
+{"input":"Come sometime after lunch, maybe","output":{"problem":null,"landmark":null,"slot":null,"urgent":false,"unavailable":false,"opt_out":false,"unclear":true}}
+{"input":"गीजर खराब है, डाकघर, सुबह ग्यारह बजे","output":{"problem":"गीजर खराब है","landmark":"डाकघर","slot":"11","urgent":false,"unavailable":false,"opt_out":false,"unclear":false}}

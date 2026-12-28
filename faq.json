@@ -1,0 +1,22 @@
+[
+  [
+    "inspection",
+    "inspection fee|visit charge|जांच शुल्क|जाँच शुल्क",
+    "The inspection fee is INR 299. / जाँच शुल्क 299 रुपये है।"
+  ],
+  [
+    "hours",
+    "working hours|opening hours|service hours|कितने बजे",
+    "Visits run from 9 am to 5 pm. / सेवा सुबह 9 से शाम 5 बजे तक है।"
+  ],
+  [
+    "parts",
+    "parts included|spares included|पुर्जे शामिल",
+    "Spare parts are billed separately. / पुर्जों का शुल्क अलग है।"
+  ],
+  [
+    "cancel",
+    "cancellation fee|cancel charge|रद्द करने का शुल्क",
+    "Cancellation before dispatch is free. / तकनीशियन के निकलने से पहले रद्द करना मुफ्त है।"
+  ]
+]

@@ -1,0 +1,341 @@
+{
+  "day": "2026-12-27",
+  "calls": [
+    {
+      "customer": 1,
+      "key": "7",
+      "text": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "7",
+        "Invalid key. A coordinator will review your booking.",
+        "Invalid key."
+      ],
+      "action": "review",
+      "reason": "Invalid key.",
+      "human": true,
+      "suppress": false,
+      "available": [
+        "09",
+        "15"
+      ],
+      "original": "09"
+    },
+    {
+      "customer": 2,
+      "key": "",
+      "text": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "[no answer]",
+        "No answer. Confirmation pending."
+      ],
+      "action": "review",
+      "reason": "No answer. Confirmation pending.",
+      "human": true,
+      "suppress": false,
+      "available": [
+        "09",
+        "15"
+      ],
+      "original": "09"
+    },
+    {
+      "customer": 3,
+      "key": "1",
+      "text": "Actually, I will not be home",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks for confirming.",
+        "What is the appliance problem, nearby landmark and preferred time (9 am, 11 am, 1 pm or 3 pm)? / समस्या, नज़दीकी पहचान और समय बताएं।",
+        "Actually, I will not be home",
+        "Customer unavailable. Released for rebooking and human follow-up."
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "unavailable": true,
+        "opt_out": false,
+        "unclear": false
+      },
+      "action": "release",
+      "reason": "Customer unavailable. Released for rebooking and human follow-up.",
+      "human": true,
+      "suppress": false,
+      "available": [
+        "13",
+        "15"
+      ],
+      "original": "13"
+    },
+    {
+      "customer": 4,
+      "key": "1",
+      "text": "Come sometime after lunch, maybe",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks for confirming.",
+        "What is the appliance problem, nearby landmark and preferred time (9 am, 11 am, 1 pm or 3 pm)? / समस्या, नज़दीकी पहचान और समय बताएं।",
+        "Come sometime after lunch, maybe",
+        "Details missing or uncertain. Staff clarification needed."
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "unavailable": false,
+        "opt_out": false,
+        "unclear": true
+      },
+      "action": "review",
+      "reason": "Details missing or uncertain. Staff clarification needed.",
+      "human": true,
+      "suppress": false,
+      "available": [
+        "11",
+        "13",
+        "15"
+      ],
+      "original": "11"
+    },
+    {
+      "customer": 5,
+      "key": "3",
+      "text": "AC leaking, near Metro gate, 9 am",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let's check another time.",
+        "What is the appliance problem, nearby landmark and preferred time (9 am, 11 am, 1 pm or 3 pm)? / समस्या, नज़दीकी पहचान और समय बताएं।",
+        "AC leaking, near Metro gate, 9 am",
+        "Requested slot full. Staff will arrange an alternative."
+      ],
+      "details": {
+        "problem": "AC leaking",
+        "landmark": "near Metro gate",
+        "slot": "09",
+        "urgent": false,
+        "unavailable": false,
+        "opt_out": false,
+        "unclear": false
+      },
+      "action": "review",
+      "reason": "Requested slot full. Staff will arrange an alternative.",
+      "human": true,
+      "suppress": false,
+      "available": [
+        "11",
+        "13",
+        "15"
+      ],
+      "original": "11"
+    },
+    {
+      "customer": 6,
+      "key": "1",
+      "text": "There is a burning smell from the appliance",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks for confirming.",
+        "What is the appliance problem, nearby landmark and preferred time (9 am, 11 am, 1 pm or 3 pm)? / समस्या, नज़दीकी पहचान और समय बताएं।",
+        "There is a burning smell from the appliance",
+        "Urgent hazard reported. Escalated immediately."
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": true,
+        "unavailable": false,
+        "opt_out": false,
+        "unclear": false
+      },
+      "action": "review",
+      "reason": "Urgent hazard reported. Escalated immediately.",
+      "human": true,
+      "suppress": false,
+      "available": [
+        "11",
+        "13",
+        "15"
+      ],
+      "original": "11"
+    },
+    {
+      "customer": 7,
+      "key": "1",
+      "text": "How much will the repair cost?",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks for confirming.",
+        "What is the appliance problem, nearby landmark and preferred time (9 am, 11 am, 1 pm or 3 pm)? / समस्या, नज़दीकी पहचान और समय बताएं।",
+        "How much will the repair cost?",
+        "I don't have that answer. A person will review your question."
+      ],
+      "source": "unknown",
+      "action": "review",
+      "reason": "I don't have that answer. A person will review your question.",
+      "human": true,
+      "suppress": false,
+      "available": [
+        "13",
+        "15"
+      ],
+      "original": "13"
+    },
+    {
+      "customer": 8,
+      "key": "1",
+      "text": "Do not call me again",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks for confirming.",
+        "What is the appliance problem, nearby landmark and preferred time (9 am, 11 am, 1 pm or 3 pm)? / समस्या, नज़दीकी पहचान और समय बताएं।",
+        "Do not call me again",
+        "Calls suppressed. Staff must resolve the booking without calling."
+      ],
+      "source": "unknown",
+      "action": "review",
+      "reason": "Calls suppressed. Staff must resolve the booking without calling.",
+      "human": true,
+      "suppress": true,
+      "available": [
+        "13",
+        "15"
+      ],
+      "original": "13"
+    },
+    {
+      "customer": 9,
+      "key": "1",
+      "text": "फ्रिज ठंडा नहीं करता, मंदिर के पास, सुबह 9 बजे",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks for confirming.",
+        "What is the appliance problem, nearby landmark and preferred time (9 am, 11 am, 1 pm or 3 pm)? / समस्या, नज़दीकी पहचान और समय बताएं।",
+        "फ्रिज ठंडा नहीं करता, मंदिर के पास, सुबह 9 बजे",
+        "Confirmed for 09:00 with complete details."
+      ],
+      "details": {
+        "problem": "फ्रिज ठंडा नहीं करता",
+        "landmark": "मंदिर के पास",
+        "slot": "09",
+        "urgent": false,
+        "unavailable": false,
+        "opt_out": false,
+        "unclear": false
+      },
+      "action": "book",
+      "reason": "Confirmed for 09:00 with complete details.",
+      "human": false,
+      "suppress": false,
+      "available": [
+        "09",
+        "13",
+        "15"
+      ],
+      "original": "09"
+    },
+    {
+      "customer": 10,
+      "key": "2",
+      "text": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "2",
+        "Your visit is cancelled.",
+        "Customer cancelled. Slot released."
+      ],
+      "action": "cancel",
+      "reason": "Customer cancelled. Slot released.",
+      "human": false,
+      "suppress": false,
+      "available": [
+        "13",
+        "15"
+      ],
+      "original": "15"
+    }
+  ],
+  "roster": [
+    [
+      1,
+      "09",
+      1,
+      "review",
+      "Invalid key."
+    ],
+    [
+      1,
+      "11",
+      4,
+      "review",
+      "Details missing or uncertain. Staff clarification needed."
+    ],
+    [
+      1,
+      "13",
+      7,
+      "review",
+      "I don't have that answer. A person will review your question."
+    ],
+    [
+      1,
+      "15",
+      12,
+      "standby",
+      "First eligible waitlist match with prior consent."
+    ],
+    [
+      2,
+      "09",
+      2,
+      "review",
+      "No answer. Confirmation pending."
+    ],
+    [
+      2,
+      "11",
+      5,
+      "review",
+      "Requested slot full. Staff will arrange an alternative."
+    ],
+    [
+      2,
+      "13",
+      8,
+      "review",
+      "Calls suppressed. Staff must resolve the booking without calling."
+    ],
+    [
+      3,
+      "09",
+      9,
+      "book",
+      "Confirmed for 09:00 with complete details."
+    ],
+    [
+      3,
+      "11",
+      6,
+      "review",
+      "Urgent hazard reported. Escalated immediately."
+    ],
+    [
+      3,
+      "13",
+      11,
+      "standby",
+      "First eligible waitlist match with prior consent."
+    ]
+  ]
+}

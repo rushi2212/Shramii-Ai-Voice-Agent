@@ -1,0 +1,55 @@
+header[data-testid="stHeader"],#MainMenu,footer{display:none!important}
+.stMainBlockContainer{max-width:1520px;padding:32px 4% 70px}
+.stApp{font-family:"Segoe UI",sans-serif;background:#f6f7fb}
+[data-testid="stSidebar"]{background:#fff;border-right:1px solid #e8e9f1;min-width:236px!important;max-width:236px!important}
+[data-testid="stSidebarUserContent"]{padding:18px 0;margin:0 -12px}
+[data-testid="stSidebar"] button p{white-space:nowrap}
+[data-testid="stTextArea"] textarea{border:1px solid #dfe2ed;border-radius:10px}
+[data-testid="stSidebarCollapseButton"]{display:none}
+@media(max-width:780px){[data-testid="stSidebarCollapseButton"]{display:block}}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"]{gap:6px}
+[data-testid="stSidebar"] button[kind]{justify-content:flex-start;padding:11px 14px;font-weight:550;border:none;color:#60677f;background:transparent;gap:12px}
+[data-testid="stSidebar"] button[kind]:hover{background:#f6f6fc}
+[data-testid="stSidebar"] button[kind=primary]{background:#eeebff;color:#6344d9}
+[data-testid="stSidebar"] button p{font-size:15px;font-weight:600}
+[data-testid=stSidebarHeader]{min-height:0;height:0;padding:0}
+.brand,.row,.title,.badge,.avatar,.logo,.symbol{display:flex;align-items:center}
+.brand{gap:11px;font-size:23px;font-weight:750;letter-spacing:-.8px;padding:0 8px 25px}
+.logo,.symbol,.avatar{justify-content:center}
+.logo{color:white;background:linear-gradient(145deg,#8967fb,#5b36d2);width:39px;height:39px;border-radius:12px;gap:3px}
+.logo i{background:white;width:3px;border-radius:8px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.4px;color:#8991a7;padding:18px 13px 8px}
+.title{justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.head{font-size:30px;font-weight:720;letter-spacing:-1px;line-height:1.25}
+.muted{color:#737b93;font-size:14px;margin-top:5px}
+.date,.badge{border-radius:9px;font-weight:600;font-size:13px;padding:9px 14px;background:white;border:1px solid #e6e7f0}
+.badge{display:inline-flex;font-size:12px;padding:4px 10px;white-space:nowrap;border:0;border-radius:20px;gap:6px}
+.badge:before{content:"";height:6px;width:6px;background:currentColor;border-radius:10px}
+.purple{color:#6541d9;background:#efebff}.green{color:#087d61;background:#def7ee}.amber{color:#996011;background:#fff1d6}.red{color:#bf3b58;background:#ffe9ee}.blue{color:#2464b4;background:#e5f0ff}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0 0 6px}
+.stat,[class*="st-key-panel"]{background:white;border:1px solid #e5e8f1;border-radius:16px;padding:20px;box-shadow:0 3px 6px #22346403}
+.stat{display:flex;align-items:center;gap:15px}
+.stat small{color:#6a7188;font-size:14px;font-weight:500}
+.stat strong{display:block;font-size:29px;line-height:1.25;letter-spacing:-1px}
+.symbol{height:45px;width:45px;border-radius:14px;flex-shrink:0}
+.row{justify-content:space-between;gap:10px}
+.section{font-size:19px;font-weight:680;letter-spacing:-.4px}
+.avatar{width:32px;height:32px;border-radius:100%;font-size:13px;font-weight:650}
+.scroll{overflow:auto}
+.scroll table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;text-align:left}
+.scroll td,.scroll th{border:none;border-bottom:1px solid #eef0f6;padding:12px 10px;color:#535d75;text-align:left}
+.scroll th{font-size:12px;background:#f7f8fc;font-weight:600;color:#727b93}
+.scroll td:first-child{font-weight:600;color:#242a40}
+.scroll tr:last-child td{border:0}
+.person{display:flex;align-items:center;gap:9px}
+.banner{position:relative;overflow:hidden;border-radius:13px;background:linear-gradient(114deg,#35207d,#6945dd);padding:18px;color:white}
+.banner .muted{color:#ded7ff;font-size:13px}
+.wave{display:flex;gap:3px;align-items:center;height:51px;margin:8px 0}
+.wave i{background:#bdaaff;flex:1;border-radius:4px}
+.stButton button{border-radius:10px;font-weight:600;border-color:#e5e6ef}
+.stButton button[kind=primary]{border-color:transparent}
+.stButton button p{font-size:14px}
+[data-testid="stSelectbox"] [data-baseweb="select"]>div{border-color:#e0e3ee;border-radius:9px}
+[data-testid=stSidebar] [data-testid=stCaptionContainer]{padding:6px 12px}
+@media(max-width:1150px){.stats{grid-template-columns:repeat(2,1fr)}.stat{padding:12px}.stMainBlockContainer{padding:24px 3%}.scroll td,.scroll th{padding:10px 6px}}
+@media(max-width:780px){header[data-testid="stHeader"]{display:block!important;background:#f6f7fb;height:42px}.stMainBlockContainer{padding-top:55px}.stat small{font-size:12px}.stat{gap:8px}.symbol{width:32px;height:32px}.stats{gap:8px}.head{font-size:25px}}

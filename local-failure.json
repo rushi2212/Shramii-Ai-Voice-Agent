@@ -1,0 +1,38 @@
+{
+  "input": null,
+  "result": null,
+  "trace": {
+    "name": "Mock repair failure",
+    "id": "01a2bcf8-0a80-76f1-91f9-1faa3d787085",
+    "start": "2026-12-28T14:05:01.952637+00:00",
+    "end": "2026-12-28T14:05:01.979097+00:00",
+    "error": "AttributeError(\"'NoneType' object has no attribute 'casefold'\")Traceback (most recent call last):",
+    "children": [
+      {
+        "name": "calling",
+        "id": "01a2bcf8-0a83-7b40-ab78-274d08a51444",
+        "start": "2026-12-28T14:05:01.956033+00:00",
+        "end": "2026-12-28T14:05:01.957730+00:00",
+        "error": null,
+        "children": [
+          {
+            "name": "RunnableCallable",
+            "id": "01a2bcf8-0a84-7153-9872-843f75997096",
+            "start": "2026-12-28T14:05:01.957047+00:00",
+            "end": "2026-12-28T14:05:01.957616+00:00",
+            "error": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "detail",
+        "id": "01a2bcf8-0a86-79c3-9690-8b6c975b281e",
+        "start": "2026-12-28T14:05:01.958938+00:00",
+        "end": "2026-12-28T14:05:01.964986+00:00",
+        "error": "AttributeError(\"'NoneType' object has no attribute 'casefold'\")Traceback (most recent call last):",
+        "children": []
+      }
+    ]
+  }
+}

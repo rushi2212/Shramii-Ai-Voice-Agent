@@ -1,0 +1,24 @@
+SQL [('Dev', '09:00', 'Anu', 'review', 'Invalid key.'), ('Dev', '11:00', 'Dia', 'review', 'Details missing or uncertain. Staff clarification needed.'), ('Dev', '13:00', 'Gita', 'review', "I don't have that answer. A person will review your question."), ('Dev', '15:00', 'Lalit', 'standby', 'First eligible waitlist match with prior consent.'), ('Ira', '09:00', 'Bala', 'review', 'No answer. Confirmation pending.'), ('Ira', '11:00', 'Esha', 'review', 'Requested slot full. Staff will arrange an alternative.'), ('Ira', '13:00', 'Hari', 'review', 'Calls suppressed. Staff must resolve the booking without calling.'), ('Kabir', '09:00', 'Isha', 'book', 'Confirmed for 09:00 with complete details.'), ('Kabir', '11:00', 'Farah', 'review', 'Urgent hazard reported. Escalated immediately.'), ('Kabir', '13:00', 'Kavya', 'standby', 'First eligible waitlist match with prior consent.')]
+MongoDB {'customer': 1, 'key': '7', 'text': '', 'transcript': ['Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.', '7', 'Invalid key. A coordinator will review your booking.', 'Invalid key.'], 'action': 'review', 'reason': 'Invalid key.', 'human': True, 'suppress': False, 'available': ['09', '15'], 'original': '09', 'run': '9131e125-ff40-40b4-86e9-623e37eb4a9b', 'day': '2026-12-27'}
+Human count 8
+1 review Invalid key.
+2 review No answer. Confirmation pending.
+3 release Customer unavailable. Released for rebooking and human follow-up.
+4 review Details missing or uncertain. Staff clarification needed.
+5 review Requested slot full. Staff will arrange an alternative.
+6 review Urgent hazard reported. Escalated immediately.
+7 review I don't have that answer. A person will review your question.
+8 review Calls suppressed. Staff must resolve the booking without calling.
+9 book Confirmed for 09:00 with complete details.
+10 cancel Customer cancelled. Slot released.
+2026-12-27 IST | REVIEW = HOLD ONLY
+Dev      09:00  Anu      review   Invalid key.
+Dev      11:00  Dia      review   Details missing or uncertain. Staff clarification needed.
+Dev      13:00  Gita     review   I don't have that answer. A person will review your question.
+Dev      15:00  Lalit    standby  First eligible waitlist match with prior consent.
+Ira      09:00  Bala     review   No answer. Confirmation pending.
+Ira      11:00  Esha     review   Requested slot full. Staff will arrange an alternative.
+Ira      13:00  Hari     review   Calls suppressed. Staff must resolve the booking without calling.
+Kabir    09:00  Isha     book     Confirmed for 09:00 with complete details.
+Kabir    11:00  Farah    review   Urgent hazard reported. Escalated immediately.
+Kabir    13:00  Kavya    standby  First eligible waitlist match with prior consent.
